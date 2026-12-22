@@ -1,7 +1,7 @@
 # ⚡ Pulse Studio
 
-[![GitHub Release](https://img.shields.io/github/v/release/junksidetm/PulseStudio?color=3855E0&label=Release&style=flat-square)](https://github.com/junksidetm/PulseStudio/releases)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/junksidetm/PulseStudio/build.yml?branch=main&label=CI%2FCD&style=flat-square)](https://github.com/junksidetm/PulseStudio/actions)
+[![GitHub Release](https://img.shields.io/github/v/release/mrdarksidetm/PulseStudio?color=3855E0&label=Release&style=flat-square)](https://github.com/mrdarksidetm/PulseStudio/releases)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/mrdarksidetm/PulseStudio/build.yml?branch=main&label=CI%2FCD&style=flat-square)](https://github.com/mrdarksidetm/PulseStudio/actions)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square)](LICENSE)
 [![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%2B)-green.svg?style=flat-square)](https://developer.android.com)
 
@@ -24,7 +24,7 @@ Pulse Studio now bundles the complete technical standard for Material 3 Expressi
 ## 🪞 Tri-Platform Source Mirrors
 
 Pulse Studio is actively maintained and cryptographically signed across three git hosts:
-- **GitHub (Main):** [`junksidetm/PulseStudio`](https://github.com/junksidetm/PulseStudio)
+- **GitHub (Main):** [`mrdarksidetm/PulseStudio`](https://github.com/mrdarksidetm/PulseStudio)
 - **GitLab (Mirror):** `mrdarksidetm/PulseStudio`
 - **Codeberg (Mirror):** `mrdarksidetm/PulseStudio`
 
@@ -41,7 +41,7 @@ Pulse Studio is actively maintained and cryptographically signed across three gi
 
 ### 2. The Other's Way (Community FOSS Synthesis)
 Learned directly from these 6 open-source GitHub repositories:
-- **[junksidetm/Gboard-patches](https://github.com/junksidetm/Gboard-patches):** 24dp rounded preference cards, 1dp hairline row dividers, Canvas-rendered anti-aliased `MaterialChevron`, and M3 switches with check icons.
+- **[mrdarksidetm/Gboard-patches](https://github.com/mrdarksidetm/Gboard-patches):** 24dp rounded preference cards, 1dp hairline row dividers, Canvas-rendered anti-aliased `MaterialChevron`, and M3 switches with check icons.
 - **[cromaguy/Rhythm](https://github.com/cromaguy/Rhythm):** Bottom mini-player bar with live progress indicator, track info, and playback toggles.
 - **[marlboro-advance/mpvEx](https://github.com/marlboro-advance/mpvEx):** Playback speed `SegmentedButton` (`0.5x` to `2.0x`) and audio stream selection dropdowns.
 - **[DenserMeerkat/June](https://github.com/DenserMeerkat/June):** Timeline diary cards with mood badges (`Focused`, `Energetic`, `Reflective`) and tag chips.

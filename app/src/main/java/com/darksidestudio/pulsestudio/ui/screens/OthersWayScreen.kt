@@ -102,7 +102,7 @@ import kotlinx.coroutines.launch
  * - DenserMeerkat/June: Connected settings lists with 28dp/8dp adaptive corners and tactile spring physics
  * - cromaguy/Rhythm: Docked mini-player bar with live progress indicator and playback toggle
  * - marlboro-advance/mpvEx: Segmented rate buttons and dropdown media selector
- * - junksidetm/Gboard-patches: Vector chevrons, hairline dividers, and switches with checkmark thumbs
+ * - mrdarksidetm/Gboard-patches: Vector chevrons, hairline dividers, and switches with checkmark thumbs
  * - morpheapp/microg-RE: System service status banners and indicators
  */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
